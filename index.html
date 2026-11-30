@@ -164,6 +164,10 @@ a{color:inherit;text-decoration:none}
 .tk .off{font-size:min(15vw,90px);margin-top:6px}
 .tk hr{width:100%;border:0;border-top:2px dashed rgba(255,255,255,.7);margin:12px 0 10px}
 .tk a{align-self:stretch;background:#fff;color:var(--c);border-radius:999px;font-weight:700;font-size:min(4.4vw,19px);padding:9px 4px}
+.repbox{margin-top:30px;background:var(--teal-l);border:3px solid #1f6e75;border-radius:22px;padding:4px 10px 12px;--hole:var(--teal-l)}
+.repbox .cp-h{margin-top:14px;color:#1f6e75}
+.repbox .cp-h small{color:var(--ink);font-size:max(14px,min(3.8vw,20px));white-space:nowrap}
+.repbox .tk:before,.repbox .tk:after{background:var(--teal-l)}
 .tk .rk{display:inline-block;background:#fff;color:var(--c);border-radius:6px;font-size:min(4vw,18px);font-weight:700;padding:1px 10px;margin-bottom:6px}
 
 /* ---- まとめ買い ---- */
@@ -200,6 +204,44 @@ a{color:inherit;text-decoration:none}
 .icard h3{font-size:16px;font-weight:700;line-height:1.35;margin:8px 2px 0}
 .icard .pr{margin-top:auto;padding-top:4px;font-family:var(--en);font-weight:600;color:var(--red);font-size:min(7.4vw,34px);line-height:1.1;white-space:nowrap}
 .icard .pr u{text-decoration:none;font-family:var(--jp);font-weight:700;font-size:15px}
+/* お試し */
+.trial{background:var(--salmon-l)}
+.trial-box{margin-top:12px;display:grid;grid-template-columns:1fr 1fr;gap:12px;align-items:center}
+.trial-img{display:block;border-radius:7.6%;overflow:hidden}
+.trial-price .was{font-size:18px;font-weight:700;color:var(--sub)}
+.trial-price .was s{font-family:var(--en);font-weight:600;font-size:22px}
+.trial-price .now{font-family:var(--en);font-weight:600;color:var(--red);font-size:min(24vw,128px);line-height:.95;letter-spacing:-.03em}
+.trial-price .now u{text-decoration:none;font-family:var(--jp);font-weight:900;font-size:.5em;letter-spacing:0}
+.trial-price .tax{font-size:15px;color:var(--sub);font-weight:700}
+.trial-in{margin-top:10px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}
+.trial-in div{background:#fff;border-radius:10px;padding:8px 2px;font-size:max(14px,min(3.6vw,16px));font-weight:700;line-height:1.3}
+.trial-in b{display:block;font-family:var(--en);font-weight:600;font-size:19px;color:var(--teal-d)}
+.gift{margin-top:10px;background:#fff;border:2px dashed var(--red);border-radius:16px;padding:10px 12px;display:flex;align-items:center;justify-content:center;gap:12px}
+.gift .off{font-size:min(16vw,80px);color:var(--red)}
+.gift p{font-weight:700;font-size:min(4.6vw,22px);text-align:left;line-height:1.4}
+.trial .btn{margin-top:12px}
+/* フード */
+.food{background:var(--paper)}
+.fgrid{margin-top:12px;display:grid;gap:10px}
+.fb{display:flex;flex-direction:column;align-items:center;background:var(--teal-l);border-radius:18px;padding:14px 8px 10px}
+.fb .bn{font-family:var(--en);font-weight:700;font-size:min(6vw,30px);letter-spacing:.04em;line-height:1.1;white-space:nowrap}
+.fb .kn{font-size:15px;font-weight:700;color:var(--sub)}
+.fb .off{font-size:min(17vw,96px);color:var(--red);margin-top:8px}
+.fb .pt{display:flex;align-items:center;gap:4px;margin-top:8px;color:var(--teal-d)}
+.fb .pt b{font-family:var(--en);font-weight:600;font-size:min(17vw,96px);line-height:.8}
+.fb .pt span{font-weight:900;font-size:min(6vw,32px);line-height:1}
+.fb.pt{background:#fff4d9}
+.fb .lk{margin-top:10px;align-self:stretch;max-width:420px;width:100%;margin-left:auto;margin-right:auto;background:var(--ink);color:#fff;border-radius:999px;font-weight:700;font-size:min(4vw,17px);padding:8px 4px;white-space:nowrap}
+@media (max-width:599px){.trial-in{grid-template-columns:repeat(2,minmax(0,1fr))}.trial-box{grid-template-columns:1fr}.trial-img{max-width:280px;margin:0 auto;width:100%}}
+.icard .im{position:relative;display:block}
+.icard .p10{position:absolute;right:4px;bottom:4px;background:var(--red);color:#fff;border-radius:10px;padding:5px 7px}
+.icard .p10 .off{font-size:36px}
+.icard .was{margin-top:auto;padding-top:4px;font-size:14px;color:var(--sub);font-weight:700}
+.icard .was s{font-family:var(--en);font-weight:600;font-size:16px}
+.icard .was+.pr{margin-top:0;padding-top:0}
+.item-off{margin-top:8px;display:inline-flex;align-items:center;gap:12px;background:var(--red);color:#fff;border-radius:18px;padding:8px 22px}
+.item-off p{font-weight:900;font-size:min(5.6vw,28px)}
+.item-off .off{font-size:min(20vw,110px)}
 .icard .go{margin:8px 4px 0;background:var(--red);color:#fff;border-radius:999px;font-weight:700;font-size:16px;padding:7px 2px}
 .tag{display:inline-block;font-size:14px;font-weight:700;border-radius:4px;padding:0 8px;margin:6px auto 0;background:var(--teal);color:#fff}
 .tag.hu{background:var(--salmon);color:var(--ink)}
@@ -315,7 +357,9 @@ body{background-color:#b8231b;background-image:
     <a href="#repeat">リピーターさまクーポン</a>
     <a href="#fav">お気に入り登録</a>
     <a href="#matome">まとめ買いの日</a>
-    <a href="#items">人気のサプリ</a>
+    <a href="#trial">お試しセット580円</a>
+    <a href="#items">人気のサプリ10%OFF</a>
+    <a href="#food">フード</a>
   </nav>
 </aside>
 <aside class="rail r" aria-label="人気No.1とクーポン">
@@ -332,7 +376,7 @@ body{background-color:#b8231b;background-image:
     <svg class="wk" viewBox="0 0 100 110" aria-hidden="true"><path d="M50 18 L4 2 L4 72 L50 106 Z" fill="#f6d21c" stroke="#fff" stroke-width="5" stroke-linejoin="round"/><path d="M50 18 L96 2 L96 72 L50 106 Z" fill="#1f9a4a" stroke="#fff" stroke-width="5" stroke-linejoin="round"/></svg>
     <span class="t">新規の方限定</span>
     <span class="off"><b>20</b><span class="off__u"><i class="p">%</i><i class="o">OFF</i></span></span>
-    <small>クーポンを獲得</small>
+    <small>くわしく見る</small>
   </a>
   <p class="rcd" data-cd-mini></p>
 </aside>
@@ -344,7 +388,7 @@ body{background-color:#b8231b;background-image:
     <a class="top" href="https://www.rakuten.co.jp/cordy/">ショップトップ</a>
   </header>
   <div class="tape" aria-hidden="true"><div class="run" data-dup>
-    <span>楽天スーパーSALE</span><i></i><span>スタートダッシュ10%OFF</span><i></i><span>新規の方20%OFF</span><i></i><span>最大777円OFFクーポン</span><i></i><span>まとめ買いで最大10%OFF</span><i></i><span>お気に入り登録でドリームくじ</span><i></i>
+    <span>楽天スーパーSALE</span><i></i><span>スタートダッシュ10%OFF</span><i></i><span>新規の方20%OFF</span><i></i><span>最大777円OFFクーポン</span><i></i><span>まとめ買いで最大10%OFF</span><i></i><span>人気のサプリ10%OFF</span><i></i><span>お試しセット580円</span><i></i><span>お気に入り登録でドリームくじ</span><i></i>
   </div></div>
 
   <section class="fv">
@@ -408,14 +452,16 @@ body{background-color:#b8231b;background-image:
         </div>
         <span class="off"><b>20</b><span class="off__u"><i class="p">%</i><i class="o">OFF</i></span></span>
         <p class="s">当店を初めてご利用の方・対象商品</p>
-        <a class="btn" data-new-url>新規20%OFFクーポンを獲得</a>
+        <a class="btn" data-new-url>はじめての方へのページを見る</a>
       </div>
 
       <h3 class="cp-h rv">どなたでも使えるクーポン</h3>
       <div class="tickets" data-tk="all"></div>
 
-      <h3 class="cp-h rv" id="repeat">リピーターさま限定クーポン<small>税込6,000円以上・過去12か月のご購入回数で</small></h3>
-      <div class="tickets" data-tk="rep"></div>
+      <div class="repbox" id="repeat">
+        <h3 class="cp-h rv">リピーターさま限定クーポン<small>税込6,000円以上・過去12か月のご購入回数</small></h3>
+        <div class="tickets" data-tk="rep"></div>
+      </div>
     </div>
   </section>
 
@@ -448,18 +494,51 @@ body{background-color:#b8231b;background-image:
     </div>
   </section>
 
+  <!-- お試しセット -->
+  <section class="sec trial" id="trial">
+    <div class="inner">
+      <p class="lbl rv">お試しセット</p>
+      <h2 class="h2 rv">お試し4点セットが580円</h2>
+      <p class="lead rv">「うちのこ、飲んでくれるかな？」を先に確かめられます。</p>
+      <div class="trial-box rv">
+        <a class="trial-img" href="https://www.rakuten.ne.jp/gold/cordy/campaign/index.html"><img src="https://shop.r10s.jp/cordy/cabinet/item_img/sam/nml/trial-sum.jpg" alt="ペット用サプリお試し4点セット"></a>
+        <div class="trial-price">
+          <p class="was">通常 <s>1,580円</s></p>
+          <p class="now">580<u>円</u></p>
+          <p class="tax">税込</p>
+        </div>
+      </div>
+      <div class="trial-in rv"><div>コルディ<b>3g</b></div><div>クリルオイル<b>6粒</b></div><div>プラセンタ<b>1g</b></div><div>アミノファイン<b>5g</b></div></div>
+      <div class="gift rv"><span class="off"><b>20</b><span class="off__u"><i class="p">%</i><i class="o">OFF</i></span></span><p>あとで使える20%OFFクーポンをプレゼント</p></div>
+      <a class="btn rv" href="https://www.rakuten.ne.jp/gold/cordy/campaign/index.html">580円のお試しセットを見る</a>
+    </div>
+  </section>
+
   <!-- 商品 -->
   <section class="sec items" id="items">
     <div class="inner">
       <p class="lbl rv">人気のサプリ</p>
       <h2 class="h2 rv">うちのこの定番をまとめて</h2>
+      <div class="item-off rv"><p>期間中ずっと</p><span class="off"><b>10</b><span class="off__u"><i class="p">%</i><i class="o">OFF</i></span></span></div>
       <div data-items></div>
+    </div>
+  </section>
+
+  <!-- フード -->
+  <section class="sec food" id="food">
+    <div class="inner">
+      <p class="lbl rv">フード</p>
+      <h2 class="h2 rv">ごはんもいっしょにおトク</h2>
+      <div class="fgrid">
+        <a class="fb rv" data-q="アカナ オリジン"><p class="bn">ACANA・ORIJEN</p><p class="kn">アカナ・オリジン</p><span class="off"><b>10</b><span class="off__u"><i class="p">%</i><i class="o">OFF</i></span></span><span class="lk">アカナ・オリジンを見る</span></a>
+        <a class="fb pt rv" data-q="ZIWI ジウィ"><p class="bn">ZIWI</p><p class="kn">ジウィピーク</p><p class="pt"><span>ポイント</span><b>10</b><span>倍</span></p><span class="lk">ZIWIを見る</span></a>
+      </div>
     </div>
   </section>
 
   <div class="notes">
     <p>※各クーポンは楽天市場の獲得ページの条件・期間が優先されます。おひとり様1回までのものがあります。</p>
-    <p>※価格は2026年11月30日時点の税込価格です。最新の価格・在庫は各商品ページでご確認ください。</p>
+    <p>※セール価格は通常価格の10%OFFで計算した目安です。最新の価格・在庫は各商品ページでご確認ください。</p>
     <p>※人用サプリメント（モノリス虫草カプセル・しあわせくりる・URUCO）は食品です。</p>
   </div>
   <div class="thanks" aria-hidden="true"><div class="run" data-dup><span>いつもありがとうございます</span><i>うちのこ、今日も元気に</i></div></div>
@@ -477,23 +556,23 @@ body{background-color:#b8231b;background-image:
   var CP='https://coupon.rakuten.co.jp/getCoupon?getkey=';
   var T=function(s){return new Date(s+'+09:00')};
   var START=T('2026-12-03T20:00:00'), END=T('2026-12-11T01:59:59');
-  var NEW_URL=CP+'QUtGRC1KWUYxLUZPREQtRlZIOA--&rt=';
+  var NEW_URL='https://www.rakuten.co.jp/cordy/contents/newcomer/';
 
   var DASH=[
     {d:'12.3',w:'木',s:T('2026-12-03T20:00:00'),e:T('2026-12-03T23:59:59'),k:'Nkg5US1TVkZaLTRHV0QtWEJXWg--'},
     {d:'12.4',w:'金',s:T('2026-12-04T20:00:00'),e:T('2026-12-04T23:59:59'),k:'WFc4VS05Q05TLTExUEItOVhRSA--'}
   ];
   var ALL=[
-    {c:'#4fb0a1',min:'1,000',y:25,k:'NUsyNy1EUUdXLU9QWUEtRzYxUg--'},
-    {c:'#ec8585',min:'7,000',y:200,k:'WE5WNC1EQ1pRLU9ZVkstU0NLNQ--'},
-    {c:'#4599d4',min:'15,000',y:500,k:'TkJFSy1TQzI4LVgxU0ktOEJFUg--'},
-    {c:'#e8901a',min:'20,000',y:777,k:'T0Q4US1MRE1XLUo3VEItTU5IRQ--'}
+    {c:'#e8606a',min:'1,000',y:25,k:'NUsyNy1EUUdXLU9QWUEtRzYxUg--'},
+    {c:'#de4a42',min:'7,000',y:200,k:'WE5WNC1EQ1pRLU9ZVkstU0NLNQ--'},
+    {c:'#cc3329',min:'15,000',y:500,k:'TkJFSy1TQzI4LVgxU0ktOEJFUg--'},
+    {c:'#a8231b',min:'20,000',y:777,k:'T0Q4US1MRE1XLUo3VEItTU5IRQ--'}
   ];
   var REP=[
-    {c:'#4fb0a1',r:'1〜2回',y:100,k:'NFJIRC00Nk9ZLVJTVEgtQlRMNA--'},
-    {c:'#ec8585',r:'3〜5回',y:300,k:'R0FQNi1DQkw4LUtYTE0tMEdFQQ--'},
-    {c:'#4599d4',r:'6〜9回',y:500,k:'V01PRC1ERFdCLVM3T0ctTlZFVw--'},
-    {c:'#e8901a',r:'10回以上',y:700,k:'OEQ1QS1HQ1lHLTJZOTQtSTNLTg--'}
+    {c:'#1f6e75',r:'1〜2回',y:100,k:'NFJIRC00Nk9ZLVJTVEgtQlRMNA--'},
+    {c:'#1f6e75',r:'3〜5回',y:300,k:'R0FQNi1DQkw4LUtYTE0tMEdFQQ--'},
+    {c:'#1f6e75',r:'6〜9回',y:500,k:'V01PRC1ERFdCLVM3T0ctTlZFVw--'},
+    {c:'#1f6e75',r:'10回以上',y:700,k:'OEQ1QS1HQ1lHLTJZOTQtSTNLTg--'}
   ];
   var MATOME=[
     {d:'12.5',w:'土',tm:'<b>0:00</b>〜<b>23:59</b>',s:T('2026-12-05T00:00:00'),e:T('2026-12-05T23:59:59'),k2:'UUU0Ty1BRE9LLVlLS1otTEhSWA--',k3:'MFQ1US1RTUtCLTNPTVQtV1A4Wg--'},
@@ -507,7 +586,7 @@ body{background-color:#b8231b;background-image:
     {d:10,w:'木',best:1,c:[['mt','まとめ買い 11日1:59まで']]},
     {d:11,w:'金',c:[['ed','1:59 終了']]}
   ];
-  /* 価格は2026-11-30時点・最安 */
+  /* p=通常価格(最安)。セール価格は10%OFFで計算 */
   var GROUPS=[
     {h:'ペット用サプリ',list:[
       {n:'コルディ M／G 30g',i:'cordyg30a2.jpg',u:'cordyg30',id:'10000004',p:6800},
@@ -522,14 +601,13 @@ body{background-color:#b8231b;background-image:
       {n:'コルディ フローラ 30g',i:'fl30_top1.jpg',u:'cordyfl30',id:'10000022',p:8600},
       {n:'コルディ フローラ 100g',i:'fl100_top1.jpg',u:'cordyfl100',id:'10000021',p:25100},
       {n:'コルディ EX 100ml',i:'cordy_ex-sam1.jpg',u:'cordyex100',id:'10000009',p:3600},
-      {n:'わんにゃっとう 10g',i:'wnyatt-sum.jpg',u:'wannyattou',id:'10000730',p:2490},
-      {n:'納豆さらら姫',i:'nattosalala.jpg',u:'natto-sarara',id:'10000634',p:3780},
-      {n:'お試し4点セット',i:'trial-sum.jpg',u:'cordy-set',id:'10000703',p:580}
+      {n:'わんにゃっとう 10g',i:'wnyatt-sum.jpg',u:'wannyattou',id:'10000730',p:4980},
+      {n:'納豆さらら姫',i:'nattosalala.jpg',u:'natto-sarara',id:'10000634',p:4200}
     ]},
     {h:'ペットと暮らす人に',hu:1,list:[
-      {n:'モノリス<br>虫草カプセル',i:'monolith10001_s01.jpg',u:'monolith10001',id:'10000001',p:7700},
-      {n:'しあわせくりる',i:'shiawase-sam1.jpg',u:'krilloil_shiawase',id:'10000479',p:1990},
-      {n:'URUCO（ウルコ）',i:'uruco-sum01.jpg',u:'uruco',id:'10000733',p:2740}
+      {n:'モノリス<br>虫草カプセル',i:'monolith10001_s01.jpg',u:'monolith10001',id:'10000001',p:15500},
+      {n:'しあわせくりる',i:'shiawase-sam1.jpg',u:'krilloil_shiawase',id:'10000479',p:3980},
+      {n:'URUCO（ウルコ）',i:'uruco-sum01.jpg',u:'uruco',id:'10000733',p:5480}
     ]}
   ];
 
@@ -566,12 +644,13 @@ body{background-color:#b8231b;background-image:
 
   el('[data-items]').innerHTML=GROUPS.map(function(g){
     return '<h3 class="igrp">'+g.h+'</h3><div class="igrid">'+g.list.map(function(x){
-      return '<a class="icard rv" href="'+ITEM+x.u+'/"><img loading="lazy" src="'+IMG+x.i+'" alt="'+x.n.replace('<br>','')+'"><h3>'+x.n+'</h3>'+(g.hu?'<span class="tag hu">人用</span>':'')+
-        '<p class="pr">'+yen(x.p)+'<u>円〜</u></p><span class="go">商品ページへ</span>'+
+      return '<a class="icard rv" href="'+ITEM+x.u+'/"><span class="im"><img loading="lazy" src="'+IMG+x.i+'" alt="'+x.n.replace('<br>','')+'"><span class="p10">'+offP(10)+'</span></span><h3>'+x.n+'</h3>'+(g.hu?'<span class="tag hu">人用</span>':'')+
+        '<p class="was">通常 <s>'+yen(x.p)+'円</s></p><p class="pr">'+yen(Math.floor(x.p*.9))+'<u>円〜</u></p><span class="go">商品ページへ</span>'+
         '<span class="heart" data-bm="'+x.id+'">お気に入り登録</span></a>';
     }).join('')+'</div>';
   }).join('');
 
+  document.querySelectorAll('[data-q]').forEach(function(a){a.href='https://search.rakuten.co.jp/search/mall/'+encodeURIComponent(a.getAttribute('data-q'))+'/?sid=370491'});
   document.querySelectorAll('[data-bm]').forEach(function(h){
     h.addEventListener('click',function(ev){ev.preventDefault();ev.stopPropagation();
       window.open('https://my.bookmark.rakuten.co.jp/?func=reg&svid=S&shop_bid=370491&iid='+h.getAttribute('data-bm'),'_blank');});
