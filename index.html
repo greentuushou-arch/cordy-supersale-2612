@@ -77,6 +77,7 @@ a{color:inherit;text-decoration:none}
 
 /* ---- section base ---- */
 .sec{padding:44px 0 46px;text-align:center}
+.cal{padding:32px 0 34px}
 .lbl{display:inline-flex;align-items:center;gap:8px;font-size:17px;font-weight:700;color:var(--teal-d)}
 .lbl:before,.lbl:after{content:"";width:22px;height:14px;background:currentColor;-webkit-mask:var(--paw) center/contain no-repeat;mask:var(--paw) center/contain no-repeat}
 .h2{font-weight:900;font-size:min(7.4vw,44px);line-height:1.3;margin-top:4px;word-break:auto-phrase}
@@ -104,6 +105,15 @@ a{color:inherit;text-decoration:none}
 .day.now{outline:3px solid var(--red);outline-offset:-3px;border-radius:8px}
 .day.now:before{content:"いまここ";position:absolute;right:8px;top:-12px;background:var(--red);color:#fff;font-size:14px;font-weight:700;padding:1px 10px;border-radius:6px}
 .day.past{opacity:.45}
+.cal-sum{margin-top:10px;display:flex;flex-wrap:wrap;justify-content:center;gap:6px}
+.calx{margin-top:10px}
+.calx summary{list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:center;gap:10px;background:var(--ink);color:#fff;border-radius:999px;font-weight:700;font-size:min(4.8vw,21px);padding:12px 16px}
+.calx summary::-webkit-details-marker{display:none}
+.calx summary:after{content:"";width:9px;height:9px;border-right:3px solid currentColor;border-bottom:3px solid currentColor;transform:rotate(45deg) translate(-2px,-2px);transition:transform .2s}
+.calx[open] summary:after{transform:rotate(-135deg) translate(-2px,-2px)}
+.calx .cl{display:none}
+.calx[open] .op{display:none}
+.calx[open] .cl{display:inline}
 .always{margin-top:12px;background:var(--teal-l);border-radius:14px;padding:12px 14px;font-weight:700;font-size:17px;color:var(--teal-d)}
 .always b{display:block;font-size:min(5.4vw,24px);color:var(--ink)}
 
@@ -222,6 +232,18 @@ a{color:inherit;text-decoration:none}
   .rail .mini-new .t{font-size:16px;font-weight:700;line-height:1.2}
   .rail .mini-new .off{font-size:44px;color:var(--red)}
   .rail .mini-new small{grid-column:1/-1;margin-top:8px;background:var(--red);color:#fff;border-radius:999px;text-align:center;font-size:15px;font-weight:700;padding:5px 0}
+  .rail .no1{display:block;background:#fff;border-radius:18px;padding:10px 12px 12px;text-align:center;margin-bottom:10px;border:3px solid #f3d27a}
+  .rail .no1 .h{background:#f3d27a;color:var(--ink);font-weight:900;font-size:16px;white-space:nowrap;letter-spacing:0;border-radius:8px;padding:3px 4px;margin-bottom:8px}
+  .rail .no1 img{width:100%;aspect-ratio:1/1;border-radius:7.6%}
+  .rail .no1 .n{font-weight:700;font-size:17px;margin-top:6px}
+  .rail .no1 .rv2{font-size:14px;font-weight:700;color:var(--sub);white-space:nowrap;letter-spacing:0}
+  .rail .no1 .rv2 .stars{color:#e8a317;letter-spacing:-.05em;margin-right:4px}
+  .rail .no1 .rv2 b{font-family:var(--en);font-weight:600;font-size:17px;color:var(--ink);margin:0 1px}
+  .rail .no1 .pr{font-family:var(--en);font-weight:600;font-size:34px;line-height:1.1;color:var(--red)}
+  .rail .no1 .pr u{text-decoration:none;font-family:var(--jp);font-weight:700;font-size:14px}
+  .rail .no1 .go{display:block;margin-top:6px;background:var(--red);color:#fff;border-radius:999px;font-weight:700;font-size:15px;padding:6px}
+  .rail .rt{padding:8px 10px 10px}
+  .rail .rt p{font-size:19px}
   .rail .rcd{margin-top:12px;text-align:center;font-size:15px;font-weight:700;color:var(--teal-d)}
 }
 
@@ -296,8 +318,16 @@ body{background-color:#b8231b;background-image:
     <a href="#items">人気のサプリ</a>
   </nav>
 </aside>
-<aside class="rail r" aria-label="スタートダッシュと新規クーポン">
-  <a class="rt" href="#dash"><p>スタートダッシュ</p><span class="off" style="font-size:64px"><b>10</b><span class="off__u"><i class="p">%</i><i class="o">OFF</i></span></span><p class="dt">12.3・12.4 20:00〜</p></a>
+<aside class="rail r" aria-label="人気No.1とクーポン">
+  <a class="no1" href="https://item.rakuten.co.jp/cordy/cordyg30/">
+    <p class="h">当店人気No.1アイテム</p>
+    <img src="https://shop.r10s.jp/cordy/cabinet/item_img/sam/nml/cordyg30a2.jpg" alt="コルディ M／G 30g">
+    <p class="n">コルディ M／G 30g</p>
+    <p class="rv2"><span class="stars">★★★★★</span>レビュー<b>2,911</b>件</p>
+    <p class="pr">6,800<u>円〜</u></p>
+    <span class="go">商品ページへ</span>
+  </a>
+  <a class="rt" href="#dash"><p>スタートダッシュ</p><span class="off" style="font-size:52px"><b>10</b><span class="off__u"><i class="p">%</i><i class="o">OFF</i></span></span><p class="dt">12.3・12.4 20:00〜</p></a>
   <a class="mini-new" data-new-url>
     <svg class="wk" viewBox="0 0 100 110" aria-hidden="true"><path d="M50 18 L4 2 L4 72 L50 106 Z" fill="#f6d21c" stroke="#fff" stroke-width="5" stroke-linejoin="round"/><path d="M50 18 L96 2 L96 72 L50 106 Z" fill="#1f9a4a" stroke="#fff" stroke-width="5" stroke-linejoin="round"/></svg>
     <span class="t">新規の方限定</span>
@@ -345,7 +375,11 @@ body{background-color:#b8231b;background-image:
     <div class="inner">
       <p class="lbl rv">おトクカレンダー</p>
       <h2 class="h2 rv">はじまりの2日間とまとめ買いの日がおトク</h2>
-      <div class="cal-list" data-cal></div>
+      <div class="cal-sum rv"><span class="chip sd">3日・4日 夜20時〜</span><span class="chip mt">5日・10日 まとめ買い</span><span class="chip fv">4日〜 お気に入り登録</span></div>
+      <details class="calx">
+        <summary><span class="op">日ごとのおトクを見る</span><span class="cl">カレンダーを閉じる</span></summary>
+        <div class="cal-list" data-cal></div>
+      </details>
       <div class="always rv"><b>期間中ずっと使えるクーポン</b>最大777円OFF・新規の方20%OFF・リピーターさま最大700円OFF</div>
     </div>
   </section>
