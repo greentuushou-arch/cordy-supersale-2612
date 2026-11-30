@@ -222,7 +222,8 @@ a{color:inherit;text-decoration:none}
 .trial .btn{margin-top:12px}
 /* フード */
 .food{background:var(--paper)}
-.fgrid{margin-top:12px;display:grid;gap:10px}
+.fgrid{margin-top:12px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.fb.wide{grid-column:1/-1}
 .fb{display:flex;flex-direction:column;align-items:center;background:var(--teal-l);border-radius:18px;padding:14px 8px 10px}
 .fb .bn{font-family:var(--en);font-weight:700;font-size:min(6vw,30px);letter-spacing:.04em;line-height:1.1;white-space:nowrap}
 .fb .kn{font-size:15px;font-weight:700;color:var(--sub)}
@@ -589,8 +590,9 @@ body{background-color:#b8231b;background-image:
       <p class="lbl rv">フード</p>
       <h2 class="h2 rv">ごはんもいっしょにおトク</h2>
       <div class="fgrid">
-        <a class="fb rv" data-q="アカナ オリジン"><p class="bn">ACANA・ORIJEN</p><p class="kn">アカナ・オリジン</p><span class="off"><b>10</b><span class="off__u"><i class="p">%</i><i class="o">OFF</i></span></span><span class="lk">アカナ・オリジンを見る</span></a>
-        <a class="fb pt rv" data-q="ZIWI ジウィ"><p class="bn">ZIWI</p><p class="kn">ジウィピーク</p><p class="pt"><span>ポイント</span><b>10</b><span>倍</span></p><span class="lk">ZIWIを見る</span></a>
+        <a class="fb rv" href="https://search.rakuten.co.jp/search/mall/%E3%82%A2%E3%82%AB%E3%83%8A/?sid=370491"><p class="bn">ACANA</p><p class="kn">アカナ</p><span class="off"><b>10</b><span class="off__u"><i class="p">%</i><i class="o">OFF</i></span></span><span class="lk">アカナを見る</span></a>
+        <a class="fb rv" href="https://search.rakuten.co.jp/search/mall/%E3%82%AA%E3%83%AA%E3%82%B8%E3%83%B3/?sid=370491"><p class="bn">ORIJEN</p><p class="kn">オリジン</p><span class="off"><b>10</b><span class="off__u"><i class="p">%</i><i class="o">OFF</i></span></span><span class="lk">オリジンを見る</span></a>
+        <a class="fb pt wide rv" href="https://search.rakuten.co.jp/search/mall/ziwi+PEAK/?sid=370491"><p class="bn">ZIWI</p><p class="kn">ジウィピーク</p><p class="pt"><span>ポイント</span><b>10</b><span>倍</span></p><span class="lk">ZIWIを見る</span></a>
       </div>
     </div>
   </section>
