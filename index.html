@@ -345,6 +345,28 @@ body{background-color:#b8231b;background-image:
   .rail .mini-new{border-color:#fff}
   .rail .rcd{color:#fff}
 }
+
+/* ---- 福袋 ---- */
+.fuku{background:var(--red);color:#fff;position:relative;overflow:hidden}
+.fuku:before{content:"";position:absolute;inset:0;background:repeating-conic-gradient(from 0deg at 50% 0,rgba(255,224,138,.13) 0 6deg,transparent 6deg 18deg);pointer-events:none}
+.fuku .inner{position:relative}
+.fuku .lbl{color:var(--butter)}
+.fuku .h2{font-size:min(8.4vw,50px)}
+.fuku .h2 em{font-style:normal;color:var(--butter)}
+.fuku .lead{color:#fff}
+.fgrid2{margin-top:14px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.fk{background:#fff;color:var(--ink);border-radius:20px;padding:7px 7px 12px;display:flex;flex-direction:column;border:3px solid #f3d27a;transition:transform .25s}
+.fk:hover{transform:translateY(-3px)}
+.fk .im{position:relative;display:block}
+.fk img{width:100%;aspect-ratio:1/1;border-radius:7.6%}
+.fk .free{position:absolute;left:6px;top:6px;background:var(--ink);color:var(--butter);font-weight:700;font-size:15px;border-radius:6px;padding:2px 8px}
+.fk .pair{margin-top:8px;font-weight:700;line-height:1.3}
+.fk .pair span{display:block;font-size:15px;color:var(--sub)}
+.fk .pair i{display:block;font-style:normal;font-family:var(--en);font-weight:700;color:var(--red);font-size:22px;line-height:1}
+.fk .pair b{display:block;font-size:min(4.6vw,20px);white-space:nowrap}
+.fk .pr{margin-top:auto;padding-top:4px;font-family:var(--en);font-weight:600;color:var(--red);font-size:min(9.4vw,46px);line-height:1.05;white-space:nowrap}
+.fk .pr u{text-decoration:none;font-family:var(--jp);font-weight:900;font-size:16px}
+.fk .go{margin:8px 2px 0;background:var(--red);color:#fff;border-radius:999px;font-weight:700;font-size:17px;padding:8px 2px}
 .rv{opacity:0;transform:translateY(16px);transition:opacity .6s,transform .6s}
 .rv.in{opacity:1;transform:none}
 @media (prefers-reduced-motion:reduce){.tape .run,.thanks .run{animation:none}.rv{opacity:1;transform:none}}
@@ -355,6 +377,7 @@ body{background-color:#b8231b;background-image:
 <aside class="rail l" aria-label="ページ内メニュー">
   <svg class="holly" viewBox="0 0 120 130" aria-hidden="true"><path d="M60 14 L84 52 H70 L94 86 H76 L104 118 H16 L44 86 H26 L50 52 H36 Z" fill="#1f7a4d"/><path d="M60 3l3.6 7.4 8.1 1.2-5.9 5.7 1.4 8-7.2-3.8-7.2 3.8 1.4-8-5.9-5.7 8.1-1.2Z" fill="#f3d27a"/><circle cx="56" cy="46" r="4" fill="#e53b30"/><circle cx="70" cy="72" r="4" fill="#f3d27a"/><circle cx="46" cy="78" r="4" fill="#fff"/><circle cx="64" cy="102" r="4" fill="#e53b30"/><circle cx="82" cy="106" r="4" fill="#fff"/><circle cx="38" cy="108" r="4" fill="#f3d27a"/><rect x="53" y="118" width="14" height="10" fill="#7a4a2a"/></svg>
   <nav>
+    <a href="#fuku">福袋</a>
     <a href="#calendar">おトクカレンダー</a>
     <a href="#dash">スタートダッシュ</a>
     <a href="#new">はじめての方へ</a>
@@ -393,7 +416,7 @@ body{background-color:#b8231b;background-image:
     <a class="top" href="https://www.rakuten.co.jp/cordy/">ショップトップ</a>
   </header>
   <div class="tape" aria-hidden="true"><div class="run" data-dup>
-    <span>楽天スーパーSALE</span><i></i><span>スタートダッシュ10%OFF</span><i></i><span>新規の方20%OFF</span><i></i><span>最大777円OFFクーポン</span><i></i><span>まとめ買いで最大10%OFF</span><i></i><span>人気のサプリ10%OFF</span><i></i><span>お試しセット580円</span><i></i><span>お気に入り登録でドリームくじ</span><i></i>
+    <span>楽天スーパーSALE</span><i></i><span>コルディと選べる福袋</span><i></i><span>スタートダッシュ10%OFF</span><i></i><span>新規の方20%OFF</span><i></i><span>最大777円OFFクーポン</span><i></i><span>まとめ買いで最大10%OFF</span><i></i><span>人気のサプリ10%OFF</span><i></i><span>お試しセット580円</span><i></i><span>お気に入り登録でドリームくじ</span><i></i>
   </div></div>
 
   <section class="fv">
@@ -418,6 +441,41 @@ body{background-color:#b8231b;background-image:
     <p class="cd-lbl" data-cd-lbl>楽天スーパーSALE スタートまで</p>
     <div class="cd-num" data-cd-num></div>
   </div>
+
+  <!-- 福袋 -->
+  <section class="sec fuku" id="fuku">
+    <div class="inner">
+      <p class="lbl rv">福袋</p>
+      <h2 class="h2 rv">コルディと選べる<em>福袋</em></h2>
+      <p class="lead rv">定番のコルディ 30gに、もうひとつのサプリを組み合わせたセットです。</p>
+      <div class="fgrid2">
+        <a class="fk rv" href="https://item.rakuten.co.jp/cordy/com30-ami25/">
+          <span class="im"><img loading="lazy" src="https://shop.r10s.jp/cordy/cabinet/item_img/sam/nml/cordyset-sum-ami.jpg" alt="福袋 コルディM/G 30g＋アミノファイン 25g"><span class="free">送料無料</span></span>
+          <p class="pair"><span>コルディ 30g</span><i>＋</i><b>アミノファイン 25g</b></p>
+          <p class="pr">7,290<u>円〜</u></p>
+          <span class="go">福袋を見る</span>
+        </a>
+        <a class="fk rv" href="https://item.rakuten.co.jp/cordy/com30-krill30/">
+          <span class="im"><img loading="lazy" src="https://shop.r10s.jp/cordy/cabinet/item_img/sam/nml/cordyset-sum-krill.jpg" alt="福袋 コルディM/G 30g＋クリルオイル 30粒"><span class="free">送料無料</span></span>
+          <p class="pair"><span>コルディ 30g</span><i>＋</i><b>クリルオイル 30粒</b></p>
+          <p class="pr">7,290<u>円〜</u></p>
+          <span class="go">福袋を見る</span>
+        </a>
+        <a class="fk rv" href="https://item.rakuten.co.jp/cordy/com30-pra5/">
+          <span class="im"><img loading="lazy" src="https://shop.r10s.jp/cordy/cabinet/item_img/sam/nml/cordyset-sum-pra.jpg" alt="福袋 コルディM/G 30g＋プラセンタ 5g"><span class="free">送料無料</span></span>
+          <p class="pair"><span>コルディ 30g</span><i>＋</i><b>プラセンタ 5g</b></p>
+          <p class="pr">7,290<u>円〜</u></p>
+          <span class="go">福袋を見る</span>
+        </a>
+        <a class="fk rv" href="https://item.rakuten.co.jp/cordy/com30-natto/">
+          <span class="im"><img loading="lazy" src="https://shop.r10s.jp/cordy/cabinet/item_img/sam/nml/cordyset-sum-natto.jpg" alt="福袋 コルディM/G 30g＋納豆さらら姫 50g"><span class="free">送料無料</span></span>
+          <p class="pair"><span>コルディ 30g</span><i>＋</i><b>納豆さらら姫 50g</b></p>
+          <p class="pr">9,360<u>円〜</u></p>
+          <span class="go">福袋を見る</span>
+        </a>
+      </div>
+    </div>
+  </section>
 
   <!-- カレンダー -->
   <section class="sec cal" id="calendar">
