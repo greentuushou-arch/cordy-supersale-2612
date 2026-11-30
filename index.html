@@ -138,6 +138,12 @@ a{color:inherit;text-decoration:none}
 .dcard.ended .btn:after{display:none}
 
 /* ---- 新規 ---- */
+.newlink{margin-top:16px;display:grid;grid-template-columns:52px 1fr 34px;align-items:center;gap:12px;background:#fff;border:3px solid #1f9a4a;border-radius:18px;padding:12px 14px;text-align:left}
+.newlink .wk{width:52px;height:auto}
+.newlink .t{font-weight:900;font-size:min(4.8vw,23px);line-height:1.3}
+.newlink .t small{display:block;font-weight:700;font-size:max(14px,min(3.8vw,17px));color:#1f9a4a}
+.newlink .go{width:34px;height:34px;border-radius:50%;background:#1f9a4a;position:relative}
+.newlink .go:after{content:"";position:absolute;left:10px;top:12px;width:9px;height:9px;border-top:3px solid #fff;border-right:3px solid #fff;transform:rotate(45deg)}
 .newc{background:var(--red);color:#fff;border-radius:22px;padding:18px 14px 16px;margin-top:16px;position:relative}
 .newc .top{display:flex;align-items:center;justify-content:center;gap:10px}
 .newc .wk{width:44px;height:auto;flex:none}
@@ -237,6 +243,9 @@ a{color:inherit;text-decoration:none}
 .icard .im{position:relative;display:block}
 .icard .p10{position:absolute;right:4px;bottom:4px;background:var(--red);color:#fff;border-radius:10px;padding:5px 7px}
 .icard .p10 .off{font-size:36px}
+.icard .p10.big{background:#a8231b}
+.icard .p10.sp{font-weight:900;font-size:17px;padding:6px 10px;background:#a8231b}
+.icard .pr.ns{color:var(--ink)}
 .icard .was{margin-top:auto;padding-top:4px;font-size:14px;color:var(--sub);font-weight:700}
 .icard .was s{font-family:var(--en);font-weight:600;font-size:16px}
 .icard .was+.pr{margin-top:0;padding-top:0}
@@ -271,8 +280,8 @@ a{color:inherit;text-decoration:none}
   .rail .rt p{font-weight:900;font-size:22px;line-height:1.2}
   .rail .rt .dt{font-family:var(--en);font-weight:600;font-size:18px;margin-top:4px}
   .rail .mini-new{display:grid;grid-template-columns:46px 1fr;column-gap:10px;align-items:center;margin-top:10px;background:#fff;border:2px solid var(--red);color:var(--ink);border-radius:16px;padding:12px 14px}
-  .rail .mini-new .wk{grid-row:1/3;width:46px}
-  .rail .mini-new .t{font-size:16px;font-weight:700;line-height:1.2}
+  .rail .mini-new .wk{width:46px}
+  .rail .mini-new .t{font-size:16px;font-weight:700;line-height:1.35}
   .rail .mini-new .off{font-size:44px;color:var(--red)}
   .rail .mini-new small{grid-column:1/-1;margin-top:8px;background:var(--red);color:#fff;border-radius:999px;text-align:center;font-size:15px;font-weight:700;padding:5px 0}
   .rail .no1{display:block;background:#fff;border-radius:18px;padding:10px 12px 12px;text-align:center;margin-bottom:10px;border:3px solid #f3d27a}
@@ -282,6 +291,8 @@ a{color:inherit;text-decoration:none}
   .rail .no1 .rv2{font-size:14px;font-weight:700;color:var(--sub);white-space:nowrap;letter-spacing:0}
   .rail .no1 .rv2 .stars{color:#e8a317;letter-spacing:-.05em;margin-right:4px}
   .rail .no1 .rv2 b{font-family:var(--en);font-weight:600;font-size:17px;color:var(--ink);margin:0 1px}
+  .rail .no1 .was{font-size:14px;font-weight:700;color:var(--sub)}
+  .rail .no1 .was s{font-family:var(--en);font-weight:600;font-size:15px}
   .rail .no1 .pr{font-family:var(--en);font-weight:600;font-size:34px;line-height:1.1;color:var(--red)}
   .rail .no1 .pr u{text-decoration:none;font-family:var(--jp);font-weight:700;font-size:14px}
   .rail .no1 .go{display:block;margin-top:6px;background:var(--red);color:#fff;border-radius:999px;font-weight:700;font-size:15px;padding:6px}
@@ -387,7 +398,7 @@ body{background-color:#b8231b;background-image:
     <a href="#fav">お気に入り登録</a>
     <a href="#matome">まとめ買いの日</a>
     <a href="#trial">お試しセット580円</a>
-    <a href="#items">人気のサプリ10%OFF</a>
+    <a href="#items">人気のサプリ</a>
     <a href="#food">フード</a>
   </nav>
 </aside>
@@ -397,15 +408,15 @@ body{background-color:#b8231b;background-image:
     <img src="https://shop.r10s.jp/cordy/cabinet/item_img/sam/nml/cordyg30a2.jpg" alt="コルディ M／G 30g">
     <p class="n">コルディ M／G 30g</p>
     <p class="rv2"><span class="stars">★★★★★</span>レビュー<b>2,911</b>件</p>
-    <p class="pr">6,800<u>円〜</u></p>
+    <p class="was">通常 <s>6,800円</s> → 10%OFF</p>
+    <p class="pr">6,120<u>円〜</u></p>
     <span class="go">商品ページへ</span>
   </a>
   <a class="rt" href="#dash"><p>スタートダッシュ</p><span class="off" style="font-size:52px"><b>10</b><span class="off__u"><i class="p">%</i><i class="o">OFF</i></span></span><p class="dt">12.3・12.4 20:00〜</p></a>
   <a class="mini-new" data-new-url>
     <svg class="wk" viewBox="0 0 100 110" aria-hidden="true"><path d="M50 18 L4 2 L4 72 L50 106 Z" fill="#f6d21c" stroke="#fff" stroke-width="5" stroke-linejoin="round"/><path d="M50 18 L96 2 L96 72 L50 106 Z" fill="#1f9a4a" stroke="#fff" stroke-width="5" stroke-linejoin="round"/></svg>
-    <span class="t">新規の方限定</span>
-    <span class="off"><b>20</b><span class="off__u"><i class="p">%</i><i class="o">OFF</i></span></span>
-    <small>くわしく見る</small>
+    <span class="t">当店をはじめてご利用の方へ</span>
+    <small>ご案内を見る</small>
   </a>
   <p class="rcd" data-cd-mini></p>
 </aside>
@@ -417,7 +428,7 @@ body{background-color:#b8231b;background-image:
     <a class="top" href="https://www.rakuten.co.jp/cordy/">ショップトップ</a>
   </header>
   <div class="tape" aria-hidden="true"><div class="run" data-dup>
-    <span>楽天スーパーSALE</span><i></i><span>コルディと選べる福袋</span><i></i><span>スタートダッシュ10%OFF</span><i></i><span>新規の方20%OFF</span><i></i><span>最大777円OFFクーポン</span><i></i><span>まとめ買いで最大10%OFF</span><i></i><span>人気のサプリ10%OFF</span><i></i><span>お試しセット580円</span><i></i><span>お気に入り登録でドリームくじ</span><i></i>
+    <span>楽天スーパーSALE</span><i></i><span>コルディと選べる福袋</span><i></i><span>スタートダッシュ10%OFF</span><i></i><span>最大777円OFFクーポン</span><i></i><span>まとめ買いで最大10%OFF</span><i></i><span>人気のサプリ最大50%OFF</span><i></i><span>お試しセット580円</span><i></i><span>お気に入り登録でドリームくじ</span><i></i>
   </div></div>
 
   <section class="fv">
@@ -433,7 +444,7 @@ body{background-color:#b8231b;background-image:
     </div>
     <div class="fv-3">
       <a class="k" href="#dash"><p>3日・4日の夜</p><span class="off"><b>10</b><span class="off__u"><i class="p">%</i><i class="o">OFF</i></span></span></a>
-      <a href="#new"><p>新規の方限定</p><span class="off"><b>20</b><span class="off__u"><i class="p">%</i><i class="o">OFF</i></span></span></a>
+      <a href="#fuku"><p>コルディ福袋</p><span class="off" style="font-size:min(9vw,60px)"><b>7,290</b><span class="off__u"><i class="y">円</i><i class="o">〜</i></span></span></a>
       <a href="#coupon"><p>クーポン最大</p><span class="off"><b>777</b><span class="off__u"><i class="y">円</i><i class="o">OFF</i></span></span></a>
     </div>
   </section>
@@ -488,7 +499,7 @@ body{background-color:#b8231b;background-image:
         <summary><span class="op">日ごとのおトクを見る</span><span class="cl">カレンダーを閉じる</span></summary>
         <div class="cal-list" data-cal></div>
       </details>
-      <div class="always rv"><b>期間中ずっと使えるクーポン</b>最大777円OFF・新規の方20%OFF・リピーターさま最大700円OFF</div>
+      <div class="always rv"><b>期間中ずっと使えるクーポン</b>最大777円OFF・リピーターさま最大700円OFF</div>
     </div>
   </section>
 
@@ -509,15 +520,7 @@ body{background-color:#b8231b;background-image:
       <h2 class="h2 rv">期間中ずっと使えるクーポン</h2>
       <p class="cp-per">12.3<small>(木)</small>20:00 → 12.11<small>(金)</small>1:59</p>
 
-      <div class="newc rv" id="new">
-        <div class="top">
-          <svg class="wk" viewBox="0 0 100 110" aria-hidden="true"><path d="M50 18 L4 2 L4 72 L50 106 Z" fill="#f6d21c" stroke="#fff" stroke-width="5" stroke-linejoin="round"/><path d="M50 18 L96 2 L96 72 L50 106 Z" fill="#1f9a4a" stroke="#fff" stroke-width="5" stroke-linejoin="round"/></svg>
-          <p class="t">はじめてのお客さま限定</p>
-        </div>
-        <span class="off"><b>20</b><span class="off__u"><i class="p">%</i><i class="o">OFF</i></span></span>
-        <p class="s">当店を初めてご利用の方・対象商品</p>
-        <a class="btn" data-new-url>はじめての方へのページを見る</a>
-      </div>
+      <a class="newlink rv" id="new" data-new-url><svg class="wk" viewBox="0 0 100 110" aria-hidden="true"><path d="M50 18 L4 2 L4 72 L50 106 Z" fill="#f6d21c" stroke="#fff" stroke-width="5" stroke-linejoin="round"/><path d="M50 18 L96 2 L96 72 L50 106 Z" fill="#1f9a4a" stroke="#fff" stroke-width="5" stroke-linejoin="round"/></svg><span class="t">はじめてご利用の方へ<small>ご案内ページを見る</small></span><span class="go"></span></a>
 
       <h3 class="cp-h rv">どなたでも使えるクーポン</h3>
       <div class="tickets" data-tk="all"></div>
@@ -579,7 +582,7 @@ body{background-color:#b8231b;background-image:
     <div class="inner">
       <p class="lbl rv">人気のサプリ</p>
       <h2 class="h2 rv">うちのこの定番をまとめて</h2>
-      <div class="item-off rv"><p>期間中ずっと</p><span class="off"><b>10</b><span class="off__u"><i class="p">%</i><i class="o">OFF</i></span></span></div>
+      <div class="item-off rv"><p>期間中ずっと最大</p><span class="off"><b>50</b><span class="off__u"><i class="p">%</i><i class="o">OFF</i></span></span></div>
       <div data-items></div>
     </div>
   </section>
@@ -599,7 +602,7 @@ body{background-color:#b8231b;background-image:
 
   <div class="notes">
     <p>※各クーポンは楽天市場の獲得ページの条件・期間が優先されます。おひとり様1回までのものがあります。</p>
-    <p>※セール価格は通常価格の10%OFFで計算した目安です。最新の価格・在庫は各商品ページでご確認ください。</p>
+    <p>※セール価格は通常価格から割引率で計算した目安です。コルディ EX 100mlはセール対象外です。最新の価格・在庫は各商品ページでご確認ください。</p>
     <p>※人用サプリメント（モノリス虫草カプセル・しあわせくりる・URUCO）は食品です。</p>
   </div>
   <div class="thanks" aria-hidden="true"><div class="run" data-dup><span>いつもありがとうございます</span><i>うちのこ、今日も元気に</i></div></div>
@@ -647,7 +650,7 @@ body{background-color:#b8231b;background-image:
     {d:10,w:'木',best:1,c:[['mt','まとめ買い 11日1:59まで']]},
     {d:11,w:'金',c:[['ed','1:59 終了']]}
   ];
-  /* p=通常価格(最安)。セール価格は10%OFFで計算 */
+  /* p=通常価格(最安)。r=割引率(既定10%)、sp=特別価格、ns=セール対象外 */
   var GROUPS=[
     {h:'ペット用サプリ',list:[
       {n:'コルディ M／G 30g',i:'cordyg30a2.jpg',u:'cordyg30',id:'10000004',p:6800},
@@ -661,14 +664,14 @@ body{background-color:#b8231b;background-image:
       {n:'プラセンタ 30g',i:'placenta-01-30.jpg',u:'placenta30g',id:'10000011',p:7800},
       {n:'コルディ フローラ 30g',i:'fl30_top1.jpg',u:'cordyfl30',id:'10000022',p:8600},
       {n:'コルディ フローラ 100g',i:'fl100_top1.jpg',u:'cordyfl100',id:'10000021',p:25100},
-      {n:'コルディ EX 100ml',i:'cordy_ex-sam1.jpg',u:'cordyex100',id:'10000009',p:3600},
-      {n:'わんにゃっとう 10g',i:'wnyatt-sum.jpg',u:'wannyattou',id:'10000730',p:4980},
+      {n:'コルディ EX 100ml',i:'cordy_ex-sam1.jpg',u:'cordyex100',id:'10000009',p:3600,ns:1},
+      {n:'わんにゃっとう 10g',i:'wnyatt-sum.jpg',u:'wannyattou',id:'10000730',p:4980,r:.5},
       {n:'納豆さらら姫',i:'nattosalala.jpg',u:'natto-sarara',id:'10000634',p:4200}
     ]},
     {h:'ペットと暮らす人に',hu:1,list:[
-      {n:'モノリス<br>虫草カプセル',i:'monolith10001_s01.jpg',u:'monolith10001',id:'10000001',p:15500},
+      {n:'モノリス<br>虫草カプセル',i:'monolith10001_s01.jpg',u:'monolith10001_s4',id:'10000168',p:15500,sp:10000},
       {n:'しあわせくりる',i:'shiawase-sam1.jpg',u:'krilloil_shiawase',id:'10000479',p:3980},
-      {n:'URUCO（ウルコ）',i:'uruco-sum01.jpg',u:'uruco',id:'10000733',p:5480}
+      {n:'URUCO（ウルコ）',i:'uruco-sum01.jpg',u:'uruco',id:'10000733',p:5480,r:.5}
     ]}
   ];
 
@@ -705,8 +708,11 @@ body{background-color:#b8231b;background-image:
 
   el('[data-items]').innerHTML=GROUPS.map(function(g){
     return '<h3 class="igrp">'+g.h+'</h3><div class="igrid">'+g.list.map(function(x){
-      return '<a class="icard rv" href="'+ITEM+x.u+'/"><span class="im"><img loading="lazy" src="'+IMG+x.i+'" alt="'+x.n.replace('<br>','')+'"><span class="p10">'+offP(10)+'</span></span><h3>'+x.n+'</h3>'+(g.hu?'<span class="tag hu">人用</span>':'')+
-        '<p class="was">通常 <s>'+yen(x.p)+'円</s></p><p class="pr">'+yen(Math.floor(x.p*.9))+'<u>円〜</u></p><span class="go">商品ページへ</span>'+
+      var rate=x.r||.1, now=x.ns?x.p:(x.sp||Math.floor(x.p*(1-rate)));
+      var badge=x.ns?'':x.sp?'<span class="p10 sp">特別価格</span>':'<span class="p10'+(rate>=.5?' big':'')+'">'+offP(Math.round(rate*100))+'</span>';
+      var price=x.ns?'<p class="was">いつもの価格</p><p class="pr ns">'+yen(now)+'<u>円</u></p>':'<p class="was">通常 <s>'+yen(x.p)+'円</s></p><p class="pr">'+yen(now)+'<u>円'+(x.sp?'':'〜')+'</u></p>';
+      return '<a class="icard rv" href="'+ITEM+x.u+'/"><span class="im"><img loading="lazy" src="'+IMG+x.i+'" alt="'+x.n.replace('<br>','')+'">'+badge+'</span><h3>'+x.n+'</h3>'+(g.hu?'<span class="tag hu">人用</span>':'')+
+        price+'<span class="go">商品ページへ</span>'+
         '<span class="heart" data-bm="'+x.id+'">お気に入り登録</span></a>';
     }).join('')+'</div>';
   }).join('');
