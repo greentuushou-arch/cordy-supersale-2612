@@ -39,7 +39,7 @@ a{color:inherit;text-decoration:none}
 .hd{display:flex;align-items:center;justify-content:space-between;padding:8px 14px;background:var(--paper);border-bottom:1px solid var(--line)}
 .hd .logo{font-family:var(--en);font-weight:600;font-size:22px;letter-spacing:.32em}
 .hd small{display:block;font-size:14px;color:var(--sub)}
-.hd a.top{font-size:15px;color:var(--teal-d);font-weight:700;border-bottom:1px solid currentColor}
+.hd a.top{white-space:nowrap;font-size:15px;color:var(--teal-d);font-weight:700;border-bottom:1px solid currentColor}
 .tape{background:var(--red);color:#fff;overflow:hidden;white-space:nowrap;font-weight:700;font-size:17px;padding:8px 0}
 .tape .run{display:inline-block;animation:run 30s linear infinite}
 .tape span{margin:0 16px}
@@ -52,9 +52,9 @@ a{color:inherit;text-decoration:none}
   repeating-linear-gradient(90deg,transparent 0 46px,rgba(214,54,43,.06) 46px 92px),var(--cream)}
 .fv-shop{font-size:min(4.4vw,20px);font-weight:700;color:var(--teal-d)}
 .fv-title{margin-top:6px;line-height:.9}
-.fv-title .r1{display:block;font-weight:900;font-size:min(11.2vw,80px);letter-spacing:-.01em;white-space:nowrap}
+.fv-title .r1{display:block;font-weight:900;font-size:min(10.6vw,80px);letter-spacing:-.01em;white-space:nowrap}
 .fv-title .r1 span{font-family:var(--en);font-weight:600;letter-spacing:0}
-.fv-title .r2{display:block;font-family:var(--en);font-weight:700;color:var(--red);font-size:min(42vw,250px);letter-spacing:-.03em;line-height:.86;margin-top:4px}
+.fv-title .r2{display:block;font-family:var(--en);font-weight:700;color:var(--red);font-size:min(37vw,250px);letter-spacing:-.03em;line-height:.86;margin-top:4px}
 .fv-catch{margin-top:12px;font-weight:700;font-size:min(5.8vw,36px);line-height:1.35;white-space:nowrap}
 .fv-catch em{font-style:normal;background:linear-gradient(transparent 62%,var(--butter) 62%)}
 .fv-date{display:inline-flex;align-items:center;gap:6px;margin-top:12px;background:var(--ink);color:#fff;border-radius:12px;padding:8px 12px;font-family:var(--en);font-weight:600;font-size:min(5.2vw,30px);white-space:nowrap}
@@ -377,7 +377,7 @@ body{background-color:#b8231b;background-image:
 .fk .pair{margin-top:8px;font-weight:700;line-height:1.3}
 .fk .pair span{display:block;font-size:15px;color:var(--sub)}
 .fk .pair i{display:block;font-style:normal;font-family:var(--en);font-weight:700;color:var(--red);font-size:22px;line-height:1}
-.fk .pair b{display:block;font-size:min(4.6vw,20px);white-space:nowrap}
+.fk .pair b{display:block;font-size:max(14px,min(4.1vw,20px));white-space:nowrap}
 .fk .pr{margin-top:auto;padding-top:4px;font-family:var(--en);font-weight:600;color:var(--red);font-size:min(9.4vw,46px);line-height:1.05;white-space:nowrap}
 .fk .pr u{text-decoration:none;font-family:var(--jp);font-weight:900;font-size:16px}
 .fk .go{margin:8px 2px 0;background:var(--red);color:#fff;border-radius:999px;font-weight:700;font-size:17px;padding:8px 2px}
@@ -487,7 +487,7 @@ body{background-color:#b8231b;background-image:
     </div>
     <div class="fv-3">
       <a class="k" href="#dash"><p>3日・4日の夜</p><span class="off"><b>10</b><span class="off__u"><i class="p">%</i><i class="o">OFF</i></span></span></a>
-      <a href="#fuku"><p>コルディ福袋</p><span class="off" style="font-size:min(9vw,60px)"><b>7,290</b><span class="off__u"><i class="y">円</i><i class="o">〜</i></span></span></a>
+      <a href="#fuku"><p>コルディ福袋</p><span class="off" style="font-size:min(9vw,60px)"><b>7,290</b><span class="off__u"><i class="y">円</i><i class="o" style="font-size:.5em">〜</i></span></span></a>
       <a href="#coupon"><p>クーポン最大</p><span class="off"><b>777</b><span class="off__u"><i class="y">円</i><i class="o">OFF</i></span></span></a>
     </div>
   </section>
