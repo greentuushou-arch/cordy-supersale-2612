@@ -299,7 +299,7 @@ a{color:inherit;text-decoration:none}
   .rail .no1 .pr u{text-decoration:none;font-family:var(--jp);font-weight:700;font-size:14px}
   .rail .no1 .go{display:block;margin-top:6px;background:var(--red);color:#fff;border-radius:999px;font-weight:700;font-size:15px;padding:6px}
   .rail .rt{padding:8px 10px 10px}
-  .rail .rt p{font-size:19px}
+  .rail .rt p{font-size:19px;line-height:1.2}
   .rail .rcd{margin-top:12px;text-align:center;font-size:15px;font-weight:700;color:var(--teal-d)}
 }
 
@@ -410,7 +410,7 @@ body{background-color:#b8231b;background-image:
 .mega-card .half{display:inline-block;margin-top:8px;background:linear-gradient(180deg,#f9e79a 0%,#e6c15a 45%,#c9972b 100%);color:#7a1f12;font-weight:900;font-size:min(6.4vw,32px);line-height:1.2;border-radius:10px;padding:4px 14px;letter-spacing:.04em;border:2px solid #b8862a;box-shadow:0 0 0 2px #fff6cf inset,0 2px 4px rgba(0,0,0,.2);text-shadow:0 1px 0 rgba(255,255,255,.5)}
 @media (max-width:599px){.mega-card{grid-template-columns:1fr}.mega-card img{max-width:300px;margin:0 auto}}
 
-/* ---- スター商品の期間表 ---- */
+/* ---- 人気定番アイテムの期間表 ---- */
 .star-tl{margin-top:10px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
 .star-tl .ph{position:relative;background:#fff;border:2px solid var(--line);border-radius:14px;padding:12px 4px 8px;display:flex;flex-direction:column;align-items:center}
 .star-tl .ph .d{font-weight:700;font-size:max(14px,min(3.8vw,18px));line-height:1.3;color:var(--sub);white-space:nowrap}
@@ -434,12 +434,12 @@ body{background-color:#b8231b;background-image:
     <a href="#mega" data-mega>超目玉 12/7 23:00〜</a>
     <a href="#fuku">福袋</a>
     <a href="#calendar">おトクカレンダー</a>
-    <a href="#dash">スタートダッシュ</a>
+    <a href="#dash">スタートダッシュクーポン</a>
     <a href="#new">はじめての方へ</a>
     <a href="#coupon">期間中のクーポン</a>
     <a href="#repeat">リピーターさまクーポン</a>
     <a href="#fav">お気に入り登録</a>
-    <a href="#matome">まとめ買いの日</a>
+    <a href="#matome">まとめ買いクーポン</a>
     <a href="#trial">お試しセット580円</a>
     <a href="#items">人気のサプリ</a>
     <a href="#food">フード</a>
@@ -455,7 +455,7 @@ body{background-color:#b8231b;background-image:
     <p class="pr"><span data-no1-p>6,120</span><u>円</u></p>
     <span class="go">商品ページへ</span>
   </a>
-  <a class="rt" href="#dash"><p>スタートダッシュ</p><span class="off" style="font-size:52px"><b>10</b><span class="off__u"><i class="p">%</i><i class="o">OFF</i></span></span><p class="dt">12.3・12.4 20:00〜</p></a>
+  <a class="rt" href="#dash"><p>スタートダッシュ<br>クーポン</p><span class="off" style="font-size:52px"><b>10</b><span class="off__u"><i class="p">%</i><i class="o">OFF</i></span></span><p class="dt">12.3・12.4 20:00〜</p></a>
   <a class="mini-new" data-new-url target="_blank" rel="noopener">
     <svg class="wk" viewBox="0 0 100 110" aria-hidden="true"><path d="M50 18 L4 2 L4 72 L50 106 Z" fill="#f6d21c" stroke="#fff" stroke-width="5" stroke-linejoin="round"/><path d="M50 18 L96 2 L96 72 L50 106 Z" fill="#1f9a4a" stroke="#fff" stroke-width="5" stroke-linejoin="round"/></svg>
     <span class="t">当店をはじめてご利用の方へ</span>
@@ -471,7 +471,7 @@ body{background-color:#b8231b;background-image:
     <a class="top" href="https://www.rakuten.co.jp/cordy/">ショップトップ</a>
   </header>
   <div class="tape" aria-hidden="true"><div class="run" data-dup>
-    <span>楽天スーパーSALE</span><i></i><span>コルディと選べる福袋</span><i></i><span>スタートダッシュ10%OFF</span><i></i><span>最大777円OFFクーポン</span><i></i><span>まとめ買いで最大10%OFF</span><i></i><span>人気のサプリ5%〜最大50%OFF</span><i></i><span>お試しセット580円</span><i></i><span>お気に入り登録でドリームくじ</span><i></i>
+    <span>楽天スーパーSALE</span><i></i><span>コルディと選べる福袋</span><i></i><span>スタートダッシュクーポン10%OFF</span><i></i><span>最大777円OFFクーポン</span><i></i><span>まとめ買いで最大10%OFF</span><i></i><span>人気のサプリ5%〜最大50%OFF</span><i></i><span>お試しセット580円</span><i></i><span>お気に入り登録でドリームくじ</span><i></i>
   </div></div>
 
   <section class="fv">
@@ -537,7 +537,7 @@ body{background-color:#b8231b;background-image:
     <div class="inner">
       <p class="lbl rv">おトクカレンダー</p>
       <h2 class="h2 rv">はじまりの2日間とまとめ買いの日がおトク</h2>
-      <div class="cal-sum rv"><span class="chip sd">3日・4日 夜20時〜</span><span class="chip mt">5日・10日 まとめ買い</span><span class="chip fv">4日〜 お気に入り登録</span></div>
+      <div class="cal-sum rv"><span class="chip sd">3日・4日 スタートダッシュクーポン</span><span class="chip mt">5日・10日 まとめ買いクーポン</span><span class="chip fv">4日〜 お気に入り登録</span></div>
       <details class="calx">
         <summary><span class="op">日ごとのおトクを見る</span><span class="cl">カレンダーを閉じる</span></summary>
         <div class="cal-list" data-cal></div>
@@ -549,8 +549,8 @@ body{background-color:#b8231b;background-image:
   <!-- スタートダッシュ -->
   <section class="sec dash" id="dash">
     <div class="inner">
-      <p class="lbl rv">スタートダッシュ</p>
-      <h2 class="h2 rv">夜20時からの<em>4時間</em>だけ</h2>
+      <p class="lbl rv">夜20時からの4時間だけ</p>
+      <h2 class="h2 rv"><em>スタートダッシュ</em>クーポン</h2>
       <p class="cond rv">税込<b>5,000</b>円以上のお買い物で</p>
       <div class="dgrid" data-dash></div>
     </div>
@@ -616,8 +616,8 @@ body{background-color:#b8231b;background-image:
   <!-- まとめ買い -->
   <section class="sec mt" id="matome">
     <div class="inner">
-      <p class="lbl rv">まとめ買いの日</p>
-      <h2 class="h2 rv">買い置きは5日と10日に</h2>
+      <p class="lbl rv">買い置きは5日と10日に</p>
+      <h2 class="h2 rv">まとめ買いクーポン</h2>
       <div class="mdays" data-matome></div>
     </div>
   </section>
@@ -708,16 +708,16 @@ body{background-color:#b8231b;background-image:
     {d:'12.10',w:'木',tm:'<b>0:00</b>〜11日<b>1:59</b>',s:T('2026-12-10T00:00:00'),e:T('2026-12-11T01:59:59'),k2:'MUpEVi1UUUtELVRKU0UtUjFBMA--',k3:'RVNTNy0wTDZDLThSWkotN1VSUQ--'}
   ];
   var CAL=[
-    {d:3,w:'木',best:1,c:[['st','20:00 スタート'],['sd','スタートダッシュ 20:00〜23:59'],['sr','スター商品10%OFF']]},
-    {d:4,w:'金',best:1,c:[['sd','スタートダッシュ 20:00〜23:59'],['fv','お気に入り登録キャンペーン開始'],['sr','スター商品10%OFF']]},
-    {d:5,w:'土',best:1,c:[['mt','まとめ買い 最大10%OFF'],['sr','スター商品10%OFF']]},
-    {d:6,w:'日',c:[['sr5','スター商品5%OFF']]},{d:7,w:'月',best:1,c:[['sd','超目玉 23:00〜23:29'],['sr5','スター商品5%OFF']],mega:1},{d:8,w:'火',c:[['sr5','スター商品5%OFF']]},{d:9,w:'水',c:[['sr5','スター商品5%OFF']]},
-    {d:10,w:'木',best:1,c:[['mt','まとめ買い 11日1:59まで'],['sr','スター商品10%OFF']]},
+    {d:3,w:'木',best:1,c:[['st','20:00 スタート'],['sd','スタートダッシュクーポン 20〜24時'],['sr','人気定番10%OFF']]},
+    {d:4,w:'金',best:1,c:[['sd','スタートダッシュクーポン 20〜24時'],['fv','お気に入り登録キャンペーン開始'],['sr','人気定番10%OFF']]},
+    {d:5,w:'土',best:1,c:[['mt','まとめ買いクーポン'],['sr','人気定番10%OFF']]},
+    {d:6,w:'日',c:[['sr5','人気定番5%OFF']]},{d:7,w:'月',best:1,c:[['sd','超目玉 23:00〜23:29'],['sr5','人気定番5%OFF']],mega:1},{d:8,w:'火',c:[['sr5','人気定番5%OFF']]},{d:9,w:'水',c:[['sr5','人気定番5%OFF']]},
+    {d:10,w:'木',best:1,c:[['mt','まとめ買いクーポン 11日1:59まで'],['sr','人気定番10%OFF']]},
     {d:11,w:'金',c:[['ed','1:59 終了']]}
   ];
   /* p=通常価格(最安)。r=割引率(既定10%)、sp=特別価格、ns=セール対象外 */
   var GROUPS=[
-    {h:'スター商品',star:1,list:[
+    {h:'人気定番アイテム',star:1,list:[
       {n:'コルディ M／G 30g',i:'cordyg30a2.jpg',u:'cordyg30',id:'10000004',p:6800,st:[6120,6460]},
       {n:'コルディ M／G 100g',i:'cordyg100a2.jpg',u:'cordyg100',id:'10000006',p:21000,st:[18900,19950]},
       {n:'クリルオイル 30粒',i:'krilloil30sum2.jpg',u:'krilloil35',id:'10000017',p:1650,st:[1485,1567]},
